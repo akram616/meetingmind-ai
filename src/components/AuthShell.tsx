@@ -7,7 +7,7 @@ export default function AuthShell({
   title,
   subtitle,
   children,
-  footer,
+  footer, 
 }: {
   active: 'login' | 'signup';
   title: string;
